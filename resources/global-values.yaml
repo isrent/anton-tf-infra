@@ -1,0 +1,10 @@
+org: anton
+
+repo: anton-tf-infra
+
+state: 
+  bucket_prefix: anton-tfstate
+  region: us-east-2
+
+tags:
+  ManagedBy: terraform

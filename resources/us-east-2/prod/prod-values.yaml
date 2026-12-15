@@ -1,0 +1,6 @@
+env: prod
+
+dns_zone_name: anton.com
+
+tags:
+  env:prod
